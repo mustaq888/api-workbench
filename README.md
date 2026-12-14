@@ -21,3 +21,11 @@ Serve the root using `python3 -m http.server 8000` and open localhost:8000.
 - DELETE /tasks/:id
 
 The endpoint is simulated locally, not a production server; timings are local execution times. No authentication or external network requests are made. Reset restores the initial fixtures. Deploy as a static project on Vercel.
+
+## Deployed demonstration
+
+[Vercel demo](https://api-workbench-iota.vercel.app)
+
+Vercel production build status: READY (checked December 14, 2026). Deployment readiness is not a full functional or database verification.
+
+Automated Node tests: 5 passing on December 14, 2026 (repository test module).
