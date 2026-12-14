@@ -1,5 +1,11 @@
 # API Workbench
 
+Developer learning project demonstrating REST semantics and JSON inspection using a simulated API.
+
+[Developer portfolio](https://github.com/mustaq888) · [Source repository](https://github.com/mustaq888/api-workbench)
+
+## Project documentation
+
 A dark, split-pane developer tool for practicing REST methods and inspecting JSON. Includes a deterministic in-browser task API, request templates, status codes, response sizes and timings, and request history.
 
 ## Run
